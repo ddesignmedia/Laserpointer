@@ -37,3 +37,7 @@ Dadurch wird `LaserPointer.exe` direkt im Projektordner aus `LaserPointer.cs` un
 ## Lizenz
 
 Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).
+
+## Hinweis
+
+Dieses Projekt wurde mit Unterstützung von KI erstellt. Der Quellcode ist vollständig einsehbar; die Nutzung erfolgt auf eigene Verantwortung und ohne Gewährleistung im Rahmen der jeweiligen Lizenz.
