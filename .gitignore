@@ -1,0 +1,26 @@
+# Kompilierte Binärdateien & Build-Artefakte
+*.exe
+*.dll
+*.pdb
+*.obj
+bin/
+obj/
+.vs/
+
+# Secrets, Umgebungsvariablen & Schlüssel
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+vapid_keys.json
+
+# Datenbanken & Logs
+*.sqlite*
+*.db
+*.log
+
+# Betriebssystem-Dateien
+Thumbs.db
+desktop.ini
+.DS_Store
